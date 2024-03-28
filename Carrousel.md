@@ -170,6 +170,80 @@ section {
 De css werkt goed op chrome en firefox. Op arc zie ik dat de scroll balk met overflow nog niet helemaal goed ondersteund wordt. Deze verdwijnt namelijk wanneer je buiten het carousel op de pagina drukt.
 
 ## 7. Extra JS en CSS
+Ik heb de carousel laten werken doormiddel van de knoppen met deze funtie:
+```js
+const previousButton = document.querySelector("button:first-of-type")
+        const nextButton = document.querySelector("button:nth-of-type(2)")
+        const carrousel = document.querySelector("section")
+
+        previousButton.addEventListener('click', function () {
+            scrollLeft()
+        })
+
+        nextButton.addEventListener('click', function () {
+            scrollRight()
+        })
+
+        // functie voor naar rechts scrollen
+        function scrollRight() {
+            carrousel.scrollBy({
+                left: carrousel.offsetWidth,
+                behavior: 'smooth'
+            })
+        }
+
+        //functie voor naar links scrollen
+        function scrollLeft() {
+            carrousel.scrollBy({
+                left: -carrousel.offsetWidth,
+                behavior: 'smooth'
+            })
+        }
+```
+
+Ook heb ik een extra enhancement gemaakt voor de scroll bar en de buttons. Ik heb er namelijk voor gezorgd dat wanneer er javascript wordt ondersteund / gedraait wordt er buttons verschijnen maar wanneer deze er niet zijn de buttons worden omgeruild door een scrollbar. 
+
+Dit is hoe ik het heb gedaan:
+.js class gemaakt voor de knoppen en de carousel, deze kan ik vervolgens adden.
+```css
+section {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            scrollbar-width: auto;
+        }
+
+.js section {
+            scrollbar-width: none;
+        }
+
+button {
+            display: none;
+            position: absolute;
+            height: 3em;
+            width: 8em;
+            font-size: 1em;
+            background-color: #050542;
+            color: #66E5BF;
+            border-radius: 10px;
+        }
+
+        .js button {
+            display: block;
+        }
+```
+
+Met deze regel voeg ik de class js toe wanneer het html document ingeladen wordt. Deze regel wordt alleen toegepast wanneer er javascript is waaroor de standaard css regels overschreven zullen worden.
+
+Dit is hoe ik dat gedaan heb in js:
+```js
+document.documentElement.classList.add('js');
+```
+
+Ook heb ik met ```tab index=0; ``` ervoor gezorgd dat de carousel ook meegenomen wordt in het standaard tabindex van de browser waardoor je nu naar de carousel kunt tabben en deze vervolgens met pijltjes kunt gebruiken.
+
+## 8. Enhanced testen
+Ik heb op chrome firefox, en arc de js uitgezet, het resultaat is dat er op het moment dat de js uit is de scrollbar tevoorschijn komt en wanneer deze aanstaat de buttons tevoorschijn komen.
 
 
 
