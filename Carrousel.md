@@ -4,9 +4,10 @@
 De core functionaliteit van deze functie is het bekijken van content doormiddel van scrollen, door een rij van blockquotes. Als enhancements heb je bijvoorbeeld scrollsnap de buttons maar ook de mooie opmaak ervan.
 
 ## Ontwerpen
-Mijn schets van de carousel functie.
+Mijn breakdownschets van de carousel functie.
 
 ![WhatsApp Image 2024-03-28 at 14 04 42](https://github.com/Daan645/progressive-enhancement/assets/54812898/7c356275-617e-46ce-824a-a0ba20cd821b)
+Ik wil doormiddel van scrollsnap door de verschillende articles kunnen scrollen. De articles zet ik in een section met flexbox waardoor deze horizontaal gaan staan, en door middel van overflow auto kunnen de articles buiten het scherm gaan staan.
 
 ## HTML
 Voor de html wil ik article, section, blockquote, en buttons gebruiken. Deze elementen zijn ook goed betrouwbaar omdat deze een hoge score hebben op can i use, en op het moment dat deze niet worden ondersteund rendert html de content alsnog!
