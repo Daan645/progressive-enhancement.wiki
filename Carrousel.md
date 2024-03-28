@@ -79,6 +79,98 @@ Voor laag 1 de html heb ik besloten article, section, blockquote, en buttons te 
 Ik heb de html getest op arc, chrome en firefox. Deze zag er overal goed uit!
 
 ## 5. CSS
+ALs basis css heb ik flex, scroll-snap-type, scroll-snap-align-center, media queries en overflow auto gebruikt. Ook heb ik @ supports gebruikt om zo de scrollbar uit te zetten op browsers die dit niet ondersteunen.
+
+```css
+
+section {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+        }
+
+        article {
+            display: flex;
+            align-items: center;
+            background-color: #A675F5;
+            height: 50em;
+            scroll-snap-align: center;
+
+        }
+
+        article:nth-child(2n + 0) {
+            background-color: #66E5BF;
+        }
+
+        article:nth-child(3n + 0) {
+            background-color: #FFFC86;
+        }
+
+        blockquote {
+            font-weight: bold;
+            font-size: 3em;
+            text-align: center;
+            width: 50em;
+            position: relative;
+        }
+
+        button {
+            position: absolute;
+            height: 3em;
+            width: 8em;
+            font-size: 1em;
+            background-color: #050542;
+            color: #66E5BF;
+            border-radius: 10px;
+        }
+
+        button:first-of-type {
+            top: 47em;
+            left: 2em;
+        }
+
+        button:nth-of-type(2) {
+            right: 2em;
+            top: 47em;
+        }
+
+
+        button:focus-visible {
+            outline: 3px #050542; /* Rode omlijning bij focus */
+            outline-offset: 5px;
+        }
+
+        @supports(scrollbar-width: none) {
+            section {
+                scrollbar-width:none;
+            }
+        }
+
+        /*media queries om de carrousel responsive te maken*/
+        @media screen and (max-width: 2500px) {
+            blockquote {
+                width: 30em;
+            }
+        }
+
+        @media screen and (max-width: 1600px) {
+            blockquote {
+                width: 13em;
+            }
+        }
+
+        @media screen and (max-width: 800px) {
+            blockquote {
+                width: 8em;
+            }
+        }
+```
+
+## 6. CSS testen
+De css werkt goed op chrome en firefox. Op arc zie ik dat de scroll balk met overflow nog niet helemaal goed ondersteund wordt. Deze verdwijnt namelijk wanneer je buiten het carousel op de pagina drukt.
+
+## 7. Extra JS en CSS
+
 
 
 
