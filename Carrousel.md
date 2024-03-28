@@ -245,6 +245,9 @@ Ook heb ik met ```tab index=0; ``` ervoor gezorgd dat de carousel ook meegenomen
 ## 8. Enhanced testen
 Ik heb op chrome firefox, en arc de js uitgezet, het resultaat is dat er op het moment dat de js uit is de scrollbar tevoorschijn komt en wanneer deze aanstaat de buttons tevoorschijn komen.
 
+## Bronnen
+- [Scrollby](https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollBy)
+- [Tabindex](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/tabindex)
 
 
 
