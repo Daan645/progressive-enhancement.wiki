@@ -2,6 +2,8 @@
 De core functionaliteit is het tonen van informatie bij de bijpassende vraag. Dit kan verbeterd worden door het uit te laten klappen.
 
 ## 2. Ontwerpen
+![WhatsApp Image 2024-03-29 at 18 24 52](https://github.com/Daan645/progressive-enhancement/assets/54812898/08f8b650-0543-46c6-84c9-57cb093b7b3f)
+Ik wil door middel van het details element de p kunnen laten uitklappen en de style in deze state veranderen.
 
 
 ## 3. HTML
@@ -14,6 +16,47 @@ De details wordt door 97% ondersteund. Je ziet dat deze vooral op oudere versies
 **Summary:**
 ![image](https://github.com/Daan645/progressive-enhancement/assets/54812898/78e95670-093a-4f08-be9e-9e44beb94b9b)
 Bij summary is het ook hetzelfde geval, vooral bij de outdated versies van browsers wordt deze niet ondersteund.
+
+Dit is hoe ik de detail en summary heb toegepast in de html.
+```html
+<details>
+    <summary>
+        Wat is frontend development?
+    </summary>
+    <p>
+        Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij
+        ons, je hebt dus geen voorkennis nodig
+    </p>
+</details>
+
+<details>
+    <summary>
+        Moet ik al kunnen coderen?
+    </summary>
+    <p>
+        Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, we kunnen je alles leren! Als je
+        wel al voorkennis hebt, is dat alleen maar goed, dan kunnen we je helpen je skills te verbeteren en te verdiepen
+        in de stof.
+    </p>
+</details>
+
+<details>
+    <summary>
+        Wat is een Associate Degree?
+    </summary>
+    <p>
+        Een Associate degree-opleiding is een tweejarige hbo-opleiding op niveau 5. Een Ad slaat een brug tussen het
+        mbo-4 (niveau 4) en een hbo-bachelor (niveau 6). Met een Associate degree kies je voor een praktijkgerichte
+        hbo-opleiding; je wordt opgeleid voor een beroep dat aansluit bij de praktijk. In dit geval word je opgeleid tot
+        ‘frontend designer/developer' of kortweg ‘frontender’. Frontenders ontwerpen en maken interactieve,
+        toegankelijke toepassingen voor het web. Frontenders werken binnen het gebied van software development,
+        interactieontwerp en digitaal visueel ontwerp.
+        Na afronding van deze tweejarige hbo-opleiding, krijg je een wettelijk erkend hbo-diploma met de graad Associate
+        degree. Met dit Ad-diploma kun je direct aan de slag in het werkveld of doorstromen naar de bacheloropleiding
+        Communication and Multimedia Design (CMD).
+    </p>
+</details>
+```
 
 
 
