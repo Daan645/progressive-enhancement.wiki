@@ -135,7 +135,7 @@ details {
         }
 ```
 
-## Test met enhanced aanpassingen
+## 8. Test met enhanced aanpassingen
 Alles werkt zoals toebehoren!
 
 
