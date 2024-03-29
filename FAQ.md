@@ -58,5 +58,85 @@ Dit is hoe ik de detail en summary heb toegepast in de html.
 </details>
 ```
 
+## 4. HTML Test 
+Ik heb de html getest in arc, firefox en chrome. De html ziet eruit zoals het hoort!
+
+## 5. CSS
+Ik heb basis css toegevoegd om een background color en de tekststijl aan te passen met de margins en borders.
+
+## 6. CSS Test
+De CSS werkt zoals het hoort op arc, firefox en chrome!
+
+## 7. Extra CSS 
+Ik heb de list style veranderd en deze een transform gegeven zodat deze weer veranderd in een kruisje.
+
+Dit is het eindresultaat van mijn css:
+
+```css
+details {
+            font-weight: bold;
+        }
+
+        summary, p {
+            padding: 1em 1em 1em 3em;
+        }
+
+        details > summary {
+            border: #050542 2px solid;
+            width: 17em;
+            margin: 1em 1em 0 1em;
+            border-radius: 10px;
+            cursor: pointer;
+            position: relative; /* Nodig om pseudo-elementen te positioneren */
+            list-style-type: none;
+        }
+
+        details > summary::before {
+            content: '+';
+            font-size: 2em;
+            position: absolute;
+            left: 0.5em;
+            bottom: 0.1em;
+            transition: transform 0.3s ease;
+        }
+
+        details[open] > summary::before {
+            transform: rotate(45deg); /* Roteer het symbool wanneer de details worden geopend */
+
+        }
+
+        details > p {
+            margin: 0 0 0 1em;
+            width: 40em;
+            background-color: #66E5BF;
+            border-radius: 0 10px 10px 10px;
+        }
+
+        details[open] > summary{
+            background-color: #66E5BF;
+            border-radius: 10px 10px 0 0;
+            border: none;
+
+        }
+
+        details[open]:first-of-type p,
+        details[open]:first-of-type summary {
+            background: #A675F5;
+        }
+
+        details[open]:nth-of-type(2) p,
+        details[open]:nth-of-type(2) summary {
+            background: #66E5BF;
+        }
+
+        details[open]:nth-of-type(3) p,
+        details[open]:nth-of-type(3) summary {
+            background: #FFFC86;
+        }
+```
+
+## Test met enhanced aanpassingen
+Alles werkt zoals toebehoren!
+
 
 
