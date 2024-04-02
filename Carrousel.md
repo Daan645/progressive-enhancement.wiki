@@ -168,7 +168,7 @@ section {
 ```
 
 ## 6. CSS testen
-De css werkt goed op chrome en firefox. Op arc zie ik dat de scroll balk met overflow nog niet helemaal goed ondersteund wordt. Deze verdwijnt namelijk wanneer je buiten het carousel op de pagina drukt.
+De css werkt goed op chrome en firefox. Op arc zie ik dat de scroll balk met overflow nog niet helemaal goed ondersteund wordt. Deze verdwijnt namelijk wanneer je buiten het carousel op de pagina drukt. Op firefox merk ik dat de knoppen er anders uitzien en het scrollen sneller gaat.
 
 ## 7. Extra JS en CSS
 Ik heb de carousel laten werken doormiddel van de knoppen met deze funtie:
