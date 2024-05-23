@@ -3,7 +3,11 @@ De core functionaliteit van de scroller is om door een lijst van items te kunnen
 
 ## 2. Schets interactie
 
+Schets: 
+![image](https://github.com/Daan645/progressive-enhancement/assets/54812898/08b6cc96-e476-4e74-92a2-947eed88a4ec)
+
 ## 3. HTML componenten / breakdown schets
+![image](https://github.com/Daan645/progressive-enhancement/assets/54812898/106d2ff3-b574-4ed7-ad7b-6575bc8af5db)
 
 Dit is uiteindelijk de html die ik heb gebruikt:
 ```html
